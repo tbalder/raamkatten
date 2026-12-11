@@ -1,12 +1,10 @@
 
 RAAMKATTEN - pixel-art katten op je bureaublad
 ==============================================
-
-Starten op Windows
-  1. Installeer Node.js (LTS-versie) van https://nodejs.org, als je dat nog niet hebt.
-  2. Pak deze map uit.
-  3. Dubbelklik op Start.bat. De eerste keer worden onderdelen gedownload.
-  4. Er verschijnt een kattenicoon in het systeemvak, bij de klok. Daar bedien je alles.
+  starten op windows
+  1. dubbelklik op raamkatten.exe en installeer
+  2.  Dubbelklik op Start.bat. De eerste keer worden onderdelen gedownload.
+  3.  Er verschijnt een kattenicoon in het systeemvak, bij de klok. Daar bedien je alles.
 
 Starten op Mac
   Dubbelklik op start.command (of typ in de Terminal: npm install && npm start).
