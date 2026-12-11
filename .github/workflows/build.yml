@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   push:
     tags: ['v*']
+permissions:
+  contents: write
 jobs:
   build:
     strategy:
@@ -22,3 +24,19 @@ jobs:
           path: |
             dist/*.exe
             dist/*.dmg
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: programma
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: download
+          name: Raamkatten (download)
+          body: Dubbelklik op de .exe (Windows) of open de .dmg (Mac). Deze versie wordt bij elke nieuwe bouw vervangen.
+          files: |
+            programma/*.exe
+            programma/*.dmg
