@@ -1,4 +1,4 @@
-name: Bouw Raamkatten
+name: Bouw Windowcats
 on:
   workflow_dispatch:
   push:
@@ -20,7 +20,7 @@ jobs:
       - run: npm run dist
       - uses: actions/upload-artifact@v4
         with:
-          name: raamkatten-${{ matrix.os }}
+          name: windowcats-${{ matrix.os }}
           path: |
             dist/*.exe
             dist/*.dmg
@@ -35,7 +35,7 @@ jobs:
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: download
-          name: Raamkatten (download)
+          name: Windowcats (download)
           body: Dubbelklik op de .exe (Windows) of open de .dmg (Mac). Deze versie wordt bij elke nieuwe bouw vervangen.
           files: |
             programma/*.exe

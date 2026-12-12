@@ -1,4 +1,9 @@
-# Raamkatten
+# ⛔ GEBRUIK NOG NIET
+# ⛔ DO NOT USE YET
+
+[English version](README.en.md)
+
+## Windowcats
 
 Pixel-art katten die over je bureaublad lopen. Zet er zoveel neer als je wilt (tot 400), geef ze speelgoed en kijk wat ze doen.
 
@@ -6,7 +11,7 @@ Pixel-art katten die over je bureaublad lopen. Zet er zoveel neer als je wilt (t
 
 **Met het programma (aanbevolen)**
 
-1. Dubbelklik op `Raamkatten.exe`.
+1. Dubbelklik op `Windowcats.exe`.
 2. Er verschijnt een kattenicoon in het systeemvak, bij de klok. Daar bedien je alles.
 
 Heb je alleen de map met bestanden? Maak het programma dan zelf, zie [Het programma bouwen](#het-programma-bouwen).
@@ -61,7 +66,7 @@ Klik met de rechtermuisknop op het kattenicoon.
 Zo maak je een `.exe` (Windows) of `.dmg` (Mac) zonder Node.js op je eigen pc.
 
 1. Zet deze map in een eigen repository op GitHub.
-2. Ga naar **Actions**, kies **Bouw Raamkatten** en klik op **Run workflow**.
+2. Ga naar **Actions**, kies **Bouw Windowcats** en klik op **Run workflow**.
 3. Na een paar minuten staat het programma onder **Artifacts**. Dubbelklikken is genoeg, je hebt dan geen Node.js meer nodig.
 
 ## Goed om te weten

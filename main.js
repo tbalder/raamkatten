@@ -107,7 +107,7 @@ function buildMenu() {
   if (!tray) return;
   const sizes = [[1, 'Mini'], [2, 'Klein'], [3, 'Middel'], [4, 'Groot']];
   const menu = Menu.buildFromTemplate([
-    { label: 'Raamkatten · ' + settings.count + (settings.count === 1 ? ' kat' : ' katten'), enabled: false },
+    { label: 'Windowcats · ' + settings.count + (settings.count === 1 ? ' kat' : ' katten'), enabled: false },
     { type: 'separator' },
     { label: 'Kat erbij (+1)', click: () => changeCount(1) },
     { label: 'Kat weg (−1)', click: () => changeCount(-1) },
@@ -161,7 +161,7 @@ function createTray() {
   if (process.platform === 'win32' || process.platform === 'linux') img = img.resize({ width: 24, height: 24 });
   else img = img.resize({ width: 18, height: 18 });
   tray = new Tray(img);
-  tray.setToolTip('Raamkatten');
+  tray.setToolTip('Windowcats');
   if (process.platform === 'win32') tray.on('click', () => tray.popUpContextMenu());
   buildMenu();
 }

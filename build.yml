@@ -1,4 +1,4 @@
-name: Bouw Raamkatten
+name: Bouw Windowcats
 on:
   workflow_dispatch:
   push:
@@ -18,7 +18,7 @@ jobs:
       - run: npm run dist
       - uses: actions/upload-artifact@v4
         with:
-          name: raamkatten-${{ matrix.os }}
+          name: windowcats-${{ matrix.os }}
           path: |
             dist/*.exe
             dist/*.dmg
